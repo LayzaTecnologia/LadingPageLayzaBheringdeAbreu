@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layza Bhering | Consultoria</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Layza Bhering de Abreu</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="home-overlay"></div>
+        <div class="home-content">
+            <p class="subtitle">DATA-DRIVEN & INSIGHTS</p>
+            <h1>Transforme Dados em Decisões Estratégicas</h1>
+            <p class="description">Consultoria especializada em Business Intelligence e soluções tecnológicas personalizadas para impulsionar a performance do seu negócio.</p>
+            <a href="#contato" class="btn">Solicitar Consultoria</a>
+        </div>
+    </section>
+
+    <section id="sobre">
+    <div class="sobre-container">
+        <div class="sobre-box highlight-blue">
+            <div class="icon">📈</div>
+            <h3>Inteligência de Negócios (BI)</h3>
+            <p>Transforme dados descentralizados em dashboards de alta performance. Reduza o tempo de análise e tome decisões estratégicas baseadas em fatos reais, maximizando sua margem de lucro.</p>
+        </div>
+        <div class="sobre-box highlight-dark">
+            <div class="icon">🎯</div>
+            <h3>Consultoria Direcionada</h3>
+            <p>Diagnóstico profundo dos seus KPIs atuais. Mapeamos gargalos operacionais e desenhamos planos de ação sob medida para estruturar processos eficientes, focados em escala.</p>
+        </div>
+        <div class="sobre-box highlight-blue">
+            <div class="icon">⚡</div>
+            <h3>Otimização & Automação</h3>
+            <p>Elimine o trabalho manual e os erros humanos. Desenvolvemos fluxos integrados e automações inteligentes que devolvem tempo produtivo e reduzem custos operacionais na sua empresa.</p>
+        </div>
+    </div>
+    </section>
+
+    <section id="servicos">
+        <p class="section-tag">ÁREAS DE ATUAÇÃO</p>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-desc">Aliando a expertise de negócio com a ciência de dados para criar inteligência competitiva corporativa.</p>
+        <div class="carousel-container">
+            <button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+            
+            <div class="carousel-wrapper">
+                <div class="carousel-track">
+                    <div class="card">
+                        <div class="card-img-placeholder" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80');"></div>
+                        <div class="card-body">
+                            <span class="card-num">01</span>
+                            <h3>Business Intelligence (BI)</h3>
+                            <p>Criação de dashboards interativos, relatórios dinâmicos, modelagem de dados (ETL) e integração de bases para monitoramento em tempo real do seu negócio.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-placeholder" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=80');"></div>
+                        <div class="card-body">
+                            <span class="card-num">02</span>
+                            <h3>Consultoria de Negócios</h3>
+                            <p>Análise aprofundada dos seus indicadores atuais, definição de metas estratégicas com base em dados históricos e mentoria técnica para implementação de BI.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-placeholder" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=400&q=80');"></div>
+                        <div class="card-body">
+                            <span class="card-num">03</span>
+                            <h3>Desenvolvimento & Automações</h3>
+                            <p>Criação de scripts com Python para automatizar tarefas manuais repetitivas, extração de dados, desenvolvimento de programas com Appsheets e de plataformas web responsivas.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-placeholder" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80');"></div>
+                        <div class="card-body">
+                            <span class="card-num">04</span>
+                            <h3>Cultura Data-Driven</h3>
+                            <p>Treinamentos e workshops corporativos para capacitar sua equipe a ler, analisar e tomar decisões baseadas em dados reais no dia a dia.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="beneficios">
+        <div class="beneficios-container">
+            <p class="section-tag">VANTAGENS COMPETITIVAS</p>
+            <h2 class="section-title">Por que centralizar sua estratégia comigo?</h2>
+            
+            <div class="beneficios-grid">
+                <div class="beneficio-item">
+                    <h4>⚡ Decisões em Tempo Real</h4>
+                    <p>Chega de esperar o fim do mês para saber se teve lucro. Seus indicadores atualizados de forma automatizada.</p>
+                </div>
+                <div class="beneficio-item">
+                    <h4>🛠️ Soluções Sob Medida</h4>
+                    <p>Não uso modelos prontos. Sua consultoria analisa o seu ecossistema de dados atual para criar o que sua empresa realmente precisa.</p>
+                </div>
+                <div class="beneficio-item">
+                    <h4>🔒 Segurança e Governança</h4>
+                    <p>Estruturação de dados seguindo boas práticas de mercado, garantindo que a informação certa chegue apenas a quem deve ver.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="contato-wrapper">
+            <div class="formulario-secao">
+                <h2>Fale conosco</h2>
+                <p>Conte-me sobre o seu desafio com dados</p>
+                
+                <form class="formulario" id="meuFormulario" action="https://formsubmit.co/officelayzatecnologia@gmail.com" method="POST">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="text" name="nome" placeholder="Nome" required>
+                    <input type="email" name="email" placeholder="E-mail" required>
+                    <textarea name="mensagem" rows="4" placeholder="Fale aqui sobre o seu negócio" required></textarea>
+                    <button type="submit">Enviar Solicitação</button>
+                </form>
+            </div>
+
+            <div class="info-secao">
+                <h2>Central de Atendimento</h2>
+                <p>Se preferir, entre em contato diretamente pelos nossos canais diretos para agilizar o atendimento.</p>
+                
+                <div class="contato-items">
+                    <div class="contato-item">
+                        <span class="contato-icon">📞</span>
+                        <div>
+                            <h4>Telefone / WhatsApp</h4>
+                            <p>(31) 97174-6427</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <span class="contato-icon">✉️</span>
+                        <div>
+                            <h4>E-mail Corporativo</h4>
+                            <p>officelayzatecnologia@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="botoes-acao">
+                    <a href="https://wa.me/5531971746427?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20sua%20consultoria%20de%20BI." target="_blank" class="link-btn btn-whatsapp">
+                        Falar no WhatsApp
+                    </a>
+                    <a href="mailto:officelayzatecnologia@gmail.com?subject=Contato via Landing Page" target="_blank" class="link-btn btn-email">
+                        Enviar E-mail
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Layza Bhering de Abreu. Todos os direitos reservados.</p>
+            <p style="font-size: 12px; margin-top: 5px; color: #888;">Foco em Business Intelligence, Análise de Dados e Consultoria de Tecnologia.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
